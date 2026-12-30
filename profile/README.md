@@ -1,6 +1,4 @@
-# turva.dev
-
-Know what AI assistants can find out about your product.
+# Know what AI assistants can find out about your product
 
 | Project | What it does |
 | --- | --- |
