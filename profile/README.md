@@ -1,8 +1,6 @@
 # turva.dev
 
-Agent-readiness audits for websites and APIs. Evidence, prioritized fixes and optional implementation.
-
-turva.dev is run by Erik Rekola in Tampere, Finland. The open-source code is in this organization, and every repository below can be read line by line.
+Know what AI assistants can find out about your product.
 
 | Project | What it does |
 | --- | --- |
